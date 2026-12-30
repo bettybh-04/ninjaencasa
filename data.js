@@ -282,7 +282,7 @@
       id: "hydrasense-wf1001",
       name: "Ninja HydraSense WF1001 — Sistema de filtración de agua",
       description: "Sistema inteligente de filtración de agua para encimera: filtra más de 80 contaminantes, sin instalación ni conexión a tubería.",
-      subcategoria: "sartenes",
+      subcategoria: "bebidas",
       marca: "Ninja",
       rango_precio: "alto",
       affiliate_link: "https://www.amazon.com/dp/B0GXWQ4FRB?tag=ninjaencasa-20",
@@ -316,7 +316,7 @@
       id: "luxe-cafe-premier",
       name: "Ninja Luxe Cafe Premier Series",
       description: "Máquina de espresso, café por goteo e infusión fría con molinillo integrado y espumador manos libres: varias formas de preparar café en un solo aparato.",
-      subcategoria: "sartenes",
+      subcategoria: "bebidas",
       marca: "Ninja",
       rango_precio: "alto",
       affiliate_link: "https://www.amazon.com/dp/B0F452YBW1?tag=ninjaencasa-20",
@@ -350,7 +350,7 @@
       id: "slushi-twist-smart",
       name: "Ninja SLUSHi Twist Smart",
       description: "Máquina de bebidas congeladas con doble barril: prepara dos sabores de granizado a la vez, con 14 controles de temperatura.",
-      subcategoria: "batidoras",
+      subcategoria: "bebidas",
       marca: "Ninja",
       rango_precio: "alto",
       affiliate_link: "https://www.amazon.com/dp/B0H42H6WS4?tag=ninjaencasa-20",
@@ -432,6 +432,7 @@ function getProductById(id){
 
 /* Ícono de respaldo por categoría, mientras no haya foto real del producto */
 const subcategoriaIcons = {
+  bebidas: `<svg width="38%" height="38%" viewBox="0 0 24 24" fill="none"><path d="M5 8h11v6a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5V8Z" stroke="currentColor" stroke-width="1.4"/><path d="M16 10h2a2 2 0 0 1 0 5h-2" stroke="currentColor" stroke-width="1.4"/></svg>`,
   freidoras: `<svg width="42%" height="42%" viewBox="0 0 24 24" fill="none"><path d="M4 10h16v7a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3v-7Z" stroke="currentColor" stroke-width="1.4"/><path d="M8 10V7a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="1.4"/><path d="M9 14.5c.6-1 1.5-1 2 0s1.4 1 2 0 1.5-1 2 0" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>`,
   batidoras: `<svg width="38%" height="38%" viewBox="0 0 24 24" fill="none"><path d="M7 3h10l-1.5 9H8.5L7 3Z" stroke="currentColor" stroke-width="1.4"/><path d="M8.5 12l1 8h5l1-8" stroke="currentColor" stroke-width="1.4"/><path d="M10 7h4" stroke="currentColor" stroke-width="1.2"/></svg>`,
   sartenes: `<svg width="42%" height="42%" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="12" r="7" stroke="currentColor" stroke-width="1.4"/><path d="M18 10h4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>`
